@@ -3,6 +3,7 @@ enableTr: true
 enableEn: true
 enableRu: true
 tr:
+  image: /uploads/blog/rusya-e-ticaret-2026-degisimler-2027-stratejisi-tr.webp
   metaTitle: "Rusya E-Ticaret Pazarı 2026: 5 Değişim ve 2027 Stratejisi"
   title: "2026 Kapanırken Rusya E-Ticaretinde Öne Çıkan 5 Değişim: Türk Markaları 2027'ye Nasıl Hazırlanmalı?"
   excerpt: "AKIT'in 10,85 trilyon ₽'lik dokuz aylık verileri, Ozon'un bölgesel büyümesi, marketplace maliyetleri ve 289-FZ ışığında Türk markalarına 2027 yol haritası."
@@ -90,6 +91,7 @@ tr:
     * [Ozon: Teslimat noktaları ve küçük şehirlerde büyüme](https://www.vedomosti.ru/business/news/2026/11/02/1241554-ozon-uvelichilos)
     * [Rospotrebnadzor: 289-FZ ve yürürlük tarihi](https://zpp.rospotrebnadzor.ru/news/federal/594052)
 en:
+  image: /uploads/blog/rusya-e-ticaret-2026-degisimler-2027-stratejisi-en.webp
   metaTitle: "Russian E-commerce 2026: Five Shifts and 2027 Market Entry Strategy"
   title: "Five Changes Shaping Russian E-commerce in 2026: A 2027 Roadmap for International Brands"
   excerpt: "Russia's online market reached RUB 10.85 trillion in nine months. Explore regional demand, marketplace costs, platform regulation and a practical 2027 market-entry roadmap."
@@ -177,6 +179,7 @@ en:
     * [Ozon: Pickup-point network and regional growth](https://www.vedomosti.ru/business/news/2026/11/02/1241554-ozon-uvelichilos)
     * [Rospotrebnadzor: Federal Law 289-FZ](https://zpp.rospotrebnadzor.ru/news/federal/594052)
 ru:
+  image: /uploads/blog/rusya-e-ticaret-2026-degisimler-2027-stratejisi-ru.webp
   metaTitle: "E-commerce России 2026: 5 изменений и стратегия на 2027 год"
   title: "Пять главных изменений в e-commerce России в 2026 году: как брендам подготовиться к 2027 году"
   excerpt: "За девять месяцев 2026 года онлайн-торговля в России достигла 10,85 трлн ₽. Анализируем регионы, экономику маркетплейсов, закон 289-ФЗ и подготовку к 2027 году."
