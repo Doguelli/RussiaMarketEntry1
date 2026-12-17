@@ -40,11 +40,13 @@ tr:
 
     20 Milyon RUB Eşiği Neden Önemli?
 
-    2026 yılında USN için KDV muafiyetinde kullanılan eşik 20 milyon RUB olarak uygulanıyor. Ancak bu eşik ilerleyen yıllarda düşüyor:
+    228-FZ sayılı kanuna göre USN’de KDV muafiyeti için yıl içinde dikkate alınan gelir eşikleri:
 
-    2026: 20 milyon RUB
-    2027: 15 milyon RUB
-    2028 ve sonrası: 10 milyon RUB
+    2026–2029: 20 milyon RUB
+    2030: 15 milyon RUB
+    2031 ve sonrası: 10 milyon RUB
+
+    1 Ocak 2027’de muafiyet için 2026’da dikkate alınan gelirin 20 milyon RUB’u aşmaması gerekir. Yıla muaf başlayan bir işletme 2027 içinde bu eşiği aşarsa KDV yükümlülüğü takip eden ayın ilk günü başlar. [Yıl içi eşikler](https://www.nalog.gov.ru/rn38/news/activities_fts/16681443/) · [Ocak 2027 kuralı](https://www.nalog.gov.ru/rn11/news/activities_fts/16668026/)
 
     Bu özellikle hızlı büyümeyi hedefleyen e-ticaret şirketleri açısından önemli. Çünkü şirketin bugün KDV'den muaf olması, satış hacmi büyüdüğünde aynı şekilde devam edeceği anlamına gelmez.
 
@@ -151,11 +153,13 @@ en:
 
     Why Does the 20 Million RUB Threshold Matter?
 
-    In 2026, the revenue threshold for VAT exemption under USN is 20 million RUB. This threshold will decrease in coming years:
+    Under Federal Law No. 228-FZ, the in-year income thresholds for VAT exemption under USN are:
 
-    2026: 20 million RUB
-    2027: 15 million RUB
-    2028 and later: 10 million RUB
+    2026–2029: 20 million RUB
+    2030: 15 million RUB
+    2031 and later: 10 million RUB
+
+    To qualify for the exemption on 1 January 2027, relevant income for 2026 must not exceed 20 million RUB. If a business that starts 2027 exempt exceeds the threshold during the year, its VAT obligation begins on the first day of the following month. [In-year thresholds](https://www.nalog.gov.ru/rn38/news/activities_fts/16681443/) · [January 2027 rule](https://www.nalog.gov.ru/rn11/news/activities_fts/16668026/)
 
     This matters for fast-growing e-commerce businesses. Being VAT-exempt today does not mean exemption continues as sales volume grows.
 
@@ -260,11 +264,13 @@ ru:
 
     Почему важен порог 20 млн руб.?
 
-    В 2026 году порог выручки для освобождения от НДС при УСН составляет 20 млн руб. В последующие годы порог снижается:
+    Федеральный закон № 228-ФЗ устанавливает следующие лимиты доходов в течение года для освобождения от НДС при УСН:
 
-    2026: 20 млн руб.
-    2027: 15 млн руб.
-    2028 и далее: 10 млн руб.
+    2026–2029: 20 млн руб.
+    2030: 15 млн руб.
+    2031 и далее: 10 млн руб.
+
+    Для освобождения с 1 января 2027 года учитываемый доход за 2026 год не должен превышать 20 млн руб. Если налогоплательщик, начавший 2027 год с освобождением, превысит лимит в течение года, обязанность по НДС возникает с первого числа следующего месяца. [Лимиты в течение года](https://www.nalog.gov.ru/rn38/news/activities_fts/16681443/) · [Правило на январь 2027 года](https://www.nalog.gov.ru/rn11/news/activities_fts/16668026/)
 
     Это особенно важно для быстрорастущих e-commerce компаний. Освобождение от НДС сегодня не означает, что оно сохранится при росте объёма продаж.
 
