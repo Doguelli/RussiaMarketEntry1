@@ -6,6 +6,7 @@ export type ContentBlock =
   | { type: "paragraph"; text: string }
   | { type: "bulletList"; title?: string; items: string[] }
   | { type: "calloutBox"; title?: string; text: string }
+  | { type: "comparisonTable"; headers: string[]; rows: string[][] }
   | { type: "statGrid"; items: { label: string; value: string }[] };
 
 interface BlockRendererProps {
@@ -89,6 +90,15 @@ function sanitizeBlocks(blocks: unknown): ContentBlock[] {
           });
         }
         break;
+      case "comparisonTable": {
+        const headers = Array.isArray(b.headers) ? b.headers.filter(isNonEmptyString) : [];
+        const rows = Array.isArray(b.rows)
+          ? b.rows.filter((row): row is string[] =>
+              Array.isArray(row) && row.length === headers.length && row.every(isNonEmptyString))
+          : [];
+        if (headers.length > 1 && rows.length) out.push({ type: "comparisonTable", headers, rows });
+        break;
+      }
       case "statGrid":
         if (Array.isArray(b.items)) {
           const items = (b.items as unknown[])
@@ -161,6 +171,22 @@ export default function BlockRenderer({ blocks, category }: BlockRendererProps) 
                   <h3 className={`text-lg font-bold ${cat.accentClass} mb-2`}>{block.title}</h3>
                 )}
                 <p className="text-slate-700 leading-relaxed">{renderInlineText(block.text)}</p>
+              </div>
+            );
+          case "comparisonTable":
+            return (
+              <div key={i} className="overflow-x-auto rounded-xl border border-slate-200">
+                <table className="min-w-[560px] w-full text-left text-sm text-slate-700">
+                  <thead className="bg-slate-100">
+                    <tr>{block.headers.map((cell, j) => <th scope="col" key={j} className="p-3 font-semibold">{cell}</th>)}</tr>
+                  </thead>
+                  <tbody>{block.rows.map((row, j) => (
+                    <tr key={j} className="border-t border-slate-200 even:bg-slate-50">
+                      <th scope="row" className="p-3 font-semibold">{row[0]}</th>
+                      {row.slice(1).map((cell, k) => <td key={k} className="p-3 align-top">{cell}</td>)}
+                    </tr>
+                  ))}</tbody>
+                </table>
               </div>
             );
           case "statGrid":

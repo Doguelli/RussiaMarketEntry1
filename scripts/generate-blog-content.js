@@ -409,6 +409,14 @@ async function main() {
         continue;
       }
 
+      // Preserve editorially reviewed, committed blocks for opted-in posts.
+      // Missing committed blocks are a build error rather than an AI fallback.
+      if (data.preserveStructured === true) {
+        if (!fs.existsSync(outPath)) throw new Error(`Missing reviewed blocks: ${slug}.${lang}.json`);
+        if (lang === sourceLang) category = keptCategory(outPath, category);
+        continue;
+      }
+
       const isAuthored = isNonEmptyString(manual[lang].body);
 
       if (isAuthored) {
