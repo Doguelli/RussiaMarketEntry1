@@ -209,32 +209,28 @@
     },
     {
       "type": "paragraph",
-      "text": "2026 yılı için USN kapsamında temel KDV istisna eşiği: **20 milyon RUB**"
-    },
-    {
-      "type": "paragraph",
-      "text": "Ancak bu eşik kalıcı değildir. FNS'nin güncel açıklamalarına göre:"
+      "text": "228-FZ sayılı kanuna göre USN’de KDV muafiyeti için yıl içinde dikkate alınan gelir eşikleri:"
     },
     {
       "type": "statGrid",
       "items": [
         {
-          "label": "2026",
+          "label": "2026–2029",
           "value": "20 milyon RUB"
         },
         {
-          "label": "2027",
+          "label": "2030",
           "value": "15 milyon RUB"
         },
         {
-          "label": "2028 ve sonrası",
+          "label": "2031 ve sonrası",
           "value": "10 milyon RUB"
         }
       ]
     },
     {
       "type": "paragraph",
-      "text": "[Nalog](https://www.nalog.gov.ru/new2026/)"
+      "text": "1 Ocak 2027’de muafiyet için 2026’da dikkate alınan gelirin 20 milyon RUB’u aşmaması gerekir. Yıla muaf başlayan bir işletme 2027 içinde bu eşiği aşarsa KDV yükümlülüğü takip eden ayın ilk günü başlar. [Yıl içi eşikler](https://www.nalog.gov.ru/rn38/news/activities_fts/16681443/) · [Ocak 2027 kuralı](https://www.nalog.gov.ru/rn11/news/activities_fts/16668026/)"
     },
     {
       "type": "paragraph",

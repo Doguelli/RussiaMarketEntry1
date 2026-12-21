@@ -209,32 +209,28 @@
     },
     {
       "type": "paragraph",
-      "text": "For 2026, the basic VAT exemption threshold under USN is: **20 million RUB**"
-    },
-    {
-      "type": "paragraph",
-      "text": "However, this threshold is not permanent. According to current FNS guidance:"
+      "text": "Under Federal Law No. 228-FZ, the in-year income thresholds for VAT exemption under USN are:"
     },
     {
       "type": "statGrid",
       "items": [
         {
-          "label": "2026",
+          "label": "2026–2029",
           "value": "20 million RUB"
         },
         {
-          "label": "2027",
+          "label": "2030",
           "value": "15 million RUB"
         },
         {
-          "label": "2028 and later",
+          "label": "2031 and later",
           "value": "10 million RUB"
         }
       ]
     },
     {
       "type": "paragraph",
-      "text": "[Nalog](https://www.nalog.gov.ru/new2026/)"
+      "text": "To qualify for the exemption on 1 January 2027, relevant income for 2026 must not exceed 20 million RUB. If a business that starts 2027 exempt exceeds the threshold during the year, its VAT obligation begins on the first day of the following month. [In-year thresholds](https://www.nalog.gov.ru/rn38/news/activities_fts/16681443/) · [January 2027 rule](https://www.nalog.gov.ru/rn11/news/activities_fts/16668026/)"
     },
     {
       "type": "paragraph",
