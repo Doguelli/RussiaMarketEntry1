@@ -81,6 +81,8 @@ function blocksToText(blocks: ContentBlock[] | undefined): string {
           return b.text;
         case "bulletList":
           return b.items.join(" ");
+        case "comparisonTable":
+          return [...b.headers, ...b.rows.flat()].join(" ");
         case "statGrid":
           return b.items.map((i) => `${i.label} ${i.value}`).join(" ");
         default:
